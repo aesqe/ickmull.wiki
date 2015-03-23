@@ -67,7 +67,7 @@ The test suite for ickmull uses nose and Python to help <tt>smoketest</tt> the s
 
 1.  Python collects every single <tt>.html</tt> file in <tt>ickmull/tests/files/smoketests/</tt>2.  It transforms the XHTML in the file into ICML using the stylesheet in <tt>ickmull/externals/xslt/tkbr2icml.xsl</tt>3.  It comparse the <tt>.icml</tt> file in <tt>ickmull/tests/files/smoketests/</tt> (the _expected_ result) with the same name as the <tt>.html</tt> file to make sure the generated ICML is **exactly** the same4.  It validates each ICML output against the base ICML schema5.  It reports any differences
 
-If it finds any differences between what was generated and what was expected (in the standalone <tt>.icml</tt>) file, it outputs a diff. Here's an example of a change in the XSLT that called the character style for <tt>&lt;em&gt;</tt> in [InDesign](/p/ickmull/wiki/InDesign) <tt>emphasis</tt> instead of <tt>i</tt>: 
+If it finds any differences between what was generated and what was expected (in the standalone <tt>.icml</tt>) file, it outputs a diff. Here's an example of a change in the XSLT that called the character style for <tt>&lt;em&gt;</tt> in [InDesign](InDesign) <tt>emphasis</tt> instead of <tt>i</tt>: 
 <pre class="prettyprint">======================================================================
 FAIL: All XHTML documents collected for smoketesting should be able to be transformed into an ICML document that matches the saved version.
 ----------------------------------------------------------------------
