@@ -1,4 +1,4 @@
-You don't need to worry about setting up the development tools if you just want to use the ickmull stylesheet to transform XHTML into ICML for importing into [InDesign](/p/ickmull/wiki/InDesign). However, if you'd like to improve the quality of the transformation or add more support to ickmull, please follow the steps below to get started. 
+You don't need to worry about setting up the development tools if you just want to use the ickmull stylesheet to transform XHTML into ICML for importing into [InDesign](InDesign). However, if you'd like to improve the quality of the transformation or add more support to ickmull, please follow the steps below to get started. 
 
 # <a name="Repository_Setup"></a>Repository Setup[](#Repository_Setup)
 
