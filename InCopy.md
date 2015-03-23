@@ -1,0 +1,3 @@
+[InCopy](/p/ickmull/wiki/InCopy) is [InDesign](/p/ickmull/wiki/InDesign)'s distributed-editing satellite tool. It allows editors to prep 'stories' for inclusion in an [InDesign](/p/ickmull/wiki/InDesign) layout. [InCopy](/p/ickmull/wiki/InCopy)'s native file format (since CS4) is .icml, an XML-based format that is a nice subset of the much larger .idml 
+
+Ickmull creates .icml files. That's why it's called that. 
