@@ -102,4 +102,4 @@ AssertionError: XML documents for DraftForJEP did not match. Diff:
 &nbsp; &nbsp; &nbsp; &nbsp;&lt;/CharacterStyleRange&gt;
 &nbsp; &nbsp; &nbsp; &nbsp;&lt;CharacterStyleRange AppliedCharacterStyle="CharacterStyle/[No character style]"&gt;
 @@ -143,7 +143,7 @@
-...</pre
+...</pre>
