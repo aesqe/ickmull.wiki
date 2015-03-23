@@ -1,4 +1,4 @@
-#xsltproc is a nearly ubiquitous xslt tool 
+xsltproc is a nearly ubiquitous xslt tool 
 
 xsltproc is probably already installed on your Mac or Linux machine. It's part of the ubiquitous libxml toolkit, which is nearly everywhere, except on Windows. For Windows users, here is an [exaustive/exhausting guide to installing libxml and libxslt](http://www.zlatkovic.com/libxml.en.html) (and, by extension, xsltproc). You can probably use another XSLT processor if you don't have xsltproc. 
 
