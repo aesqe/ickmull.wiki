@@ -8,6 +8,6 @@ See:
 > [http://www.adobe.com/devnet/indesign/pdfs/idml-specification.pdf](http://www.adobe.com/devnet/indesign/pdfs/idml-specification.pdf)
 > [http://www.adobe.com/devnet/indesign/pdfs/idml-cookbook.pdf](http://www.adobe.com/devnet/indesign/pdfs/idml-cookbook.pdf)
 
-ICML is a subset, which basically pares it down to content only. Adobe's distributed editing software, [InCopy](/aesqe/ickmull/wiki/InCopy) (think of a multi-editor news office feeding into a single newspaper layout) now uses the ICML file format as its native one. 
+ICML is a subset, which basically pares it down to content only. Adobe's distributed editing software, [InCopy](InCopy) (think of a multi-editor news office feeding into a single newspaper layout) now uses the ICML file format as its native one. 
 
 That means you can replace InCopy with any XML application -- like, say, the web -- and feed content into an InDesign layout. Or automatically update content in InDesign layouts. Or things like that. 
